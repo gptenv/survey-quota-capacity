@@ -1,0 +1,35 @@
+{
+  "request": {
+    "strata": [
+      {
+        "id": "north",
+        "target": 10,
+        "complete": 7,
+        "pending": 1
+      },
+      {
+        "id": "south",
+        "target": 8,
+        "complete": 9,
+        "pending": 1
+      }
+    ]
+  },
+  "result": {
+    "by_stratum": [
+      {
+        "id": "north",
+        "open_invitations": 2,
+        "remaining_completes": 3,
+        "overcommitted": 0
+      },
+      {
+        "id": "south",
+        "open_invitations": 0,
+        "remaining_completes": 0,
+        "overcommitted": 2
+      }
+    ],
+    "open_invitations": 2
+  }
+}
